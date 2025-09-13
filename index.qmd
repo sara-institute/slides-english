@@ -1,0 +1,6 @@
+---
+title: English Basics
+subtitle: SARA Institute of Data Science
+author: "13 Sep 2025 (updated on `r Sys.Date()`)"
+format: revealjs
+---
